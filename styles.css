@@ -1,0 +1,86 @@
+:root {
+  color-scheme: dark;
+  --bg: #05070d;
+  --panel: #101827;
+  --border: #28405d;
+  --text: #e6f4ff;
+  --accent: #89e6ff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Trebuchet MS", "Segoe UI", sans-serif;
+  color: var(--text);
+  background: radial-gradient(circle at top, #1a0f0f 0%, var(--bg) 62%);
+}
+
+.app {
+  width: min(1320px, 97vw);
+  margin: 0.8rem auto 1.3rem;
+}
+
+h1,
+h2,
+p {
+  margin: 0.2rem 0;
+}
+
+.controls-panel,
+.hud,
+.instructions {
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: color-mix(in srgb, var(--panel), transparent 9%);
+  padding: 0.65rem 0.9rem;
+  margin-top: 0.65rem;
+}
+
+.controls-panel {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+  align-items: center;
+}
+
+label {
+  font-weight: 700;
+}
+
+button,
+select {
+  border: 1px solid var(--border);
+  background: #16263d;
+  color: var(--text);
+  border-radius: 8px;
+  padding: 0.38rem 0.55rem;
+  font: inherit;
+}
+
+button:hover,
+select:hover {
+  border-color: var(--accent);
+}
+
+.hud {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(120px, 1fr));
+  gap: 0.55rem;
+  font-weight: 600;
+}
+
+canvas {
+  width: 100%;
+  height: auto;
+  border: 2px solid #4f2f22;
+  border-radius: 12px;
+  margin-top: 0.7rem;
+  background: linear-gradient(#2f1712, #140d12);
+}
+
+.instructions ul {
+  margin: 0.4rem 0;
+}
