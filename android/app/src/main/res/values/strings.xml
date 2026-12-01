@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">MELTDOWN</string>
+    <string name="title_activity_main">MELTDOWN</string>
+    <string name="package_name">com.antigravity.meltdown</string>
+    <string name="custom_url_scheme">com.antigravity.meltdown</string>
+</resources>
